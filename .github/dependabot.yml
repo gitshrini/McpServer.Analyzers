@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: nuget
+    directory: /
+    schedule:
+      interval: weekly
+    ignore:
+      # Compiled against an old Roslyn on purpose, so the package loads in older SDKs and Visual Studio.
+      - dependency-name: Microsoft.CodeAnalysis.CSharp*
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

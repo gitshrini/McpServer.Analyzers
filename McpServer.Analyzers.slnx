@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/eng/">
+    <Project Path="eng/Corpus/Corpus.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/InsecureServer/InsecureServer.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/McpServer.Analyzers.CodeFixes/McpServer.Analyzers.CodeFixes.csproj" />
+    <Project Path="src/McpServer.Analyzers/McpServer.Analyzers.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/McpServer.Analyzers.Tests/McpServer.Analyzers.Tests.csproj" />
+    <Project Path="tests/SdkBehavior.Tests/SdkBehavior.Tests.csproj" />
+  </Folder>
+</Solution>

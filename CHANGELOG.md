@@ -1,0 +1,13 @@
+# Changelog
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/). A new rule, or a rule that reports more, raises the minor version.
+
+## [Unreleased]
+
+### Added
+
+- Authorization rules MCPS1001 to MCPS1003.
+- Credential rules MCPS1101 and MCPS1102.
+- Input rules MCPS2001 to MCPS2005, which follow values across methods, services and interfaces.
+- Tool hint rules MCPS3001 and MCPS3002.
+- Code fixes for MCPS1001 and MCPS1003.

@@ -1,0 +1,30 @@
+name: False alarm or missed problem
+description: A rule reported something it shouldn't, or stayed quiet when it should have spoken up.
+body:
+  - type: input
+    id: rule
+    attributes:
+      label: Rule
+      placeholder: MCPS2003
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Smallest code that shows it
+      description: Please leave out the name of any project where you found a real vulnerability.
+      render: csharp
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+    validations:
+      required: true
