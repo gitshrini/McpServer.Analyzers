@@ -11,7 +11,7 @@ internal enum FlowKind
     /// <summary>The caller controls part of a file path.</summary>
     Path,
 
-    /// <summary>The caller controls the start of a URL, and with it the host.</summary>
+    /// <summary>The caller controls the start of a URL and with it the host.</summary>
     Url,
 
     /// <summary>The value holds the access token sent with the request.</summary>
@@ -100,7 +100,7 @@ internal readonly struct Taint : IEquatable<Taint>
 
     public Taint AsFullPath() => new(_text, _path, _url, _token, _detail, isFullPath: true);
 
-    /// <summary>The single origin of this value, or 0 when there are several.</summary>
+    /// <summary>The single origin of this value or 0 when there are several.</summary>
     public ulong SingleOrigin
     {
         get

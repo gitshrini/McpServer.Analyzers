@@ -7,7 +7,7 @@ namespace McpServer.Analyzers;
 internal static class EndpointProtection
 {
     /// <summary>
-    /// True when the endpoint requires authorization, opts out with AllowAnonymous, or hands its
+    /// True when the endpoint requires authorization, opts out with AllowAnonymous or hands its
     /// convention builder to code we can't follow.
     /// </summary>
     public static bool IsDecided(IInvocationOperation mapMcp) =>

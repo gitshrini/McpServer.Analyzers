@@ -214,7 +214,7 @@ internal sealed class Solver
             foreach (var change in method.Changes)
             {
                 // Tools clean up temporary files all the time, often named after their input. It matters when the caller
-                // picks the location, and the start of the path is tracked the same way as the start of a URL.
+                // picks the location and the start of the path is tracked the same way as the start of a URL.
                 var isCallersChoice = change.Target is not { } target || (Resolve(method, target[FlowKind.Url], FlowKind.Url) & tainted) != 0;
                 if (isCallersChoice && (change.Deletes || !deletesOnly))
                     return change;

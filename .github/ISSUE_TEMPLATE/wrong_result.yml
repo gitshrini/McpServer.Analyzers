@@ -1,5 +1,5 @@
 name: False alarm or missed problem
-description: A rule reported something it shouldn't, or stayed quiet when it should have spoken up.
+description: A rule reported something it shouldn't or stayed quiet when it should have spoken up.
 body:
   - type: input
     id: rule

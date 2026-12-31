@@ -48,7 +48,7 @@ internal static class Rules
         "MCPS2001",
         "Tool input reaches a process or script",
         "'{0}' reaches {1} without validation, so a caller can influence which command runs",
-        "Compare the value with a fixed list, or pass it through ProcessStartInfo.ArgumentList to an executable you choose.");
+        "Compare the value with a fixed list or pass it through ProcessStartInfo.ArgumentList to an executable you choose.");
 
     public static readonly DiagnosticDescriptor SqlInjection = CreateFlow(
         "MCPS2002",
@@ -66,7 +66,7 @@ internal static class Rules
         "MCPS2004",
         "Tool input chooses the host of an outgoing request",
         "'{0}' can choose the host contacted by {1}",
-        "Keep the scheme and host fixed, or compare Uri.Host with a fixed list. An absolute URL replaces HttpClient.BaseAddress.");
+        "Keep the scheme and host fixed or compare Uri.Host with a fixed list. An absolute URL replaces HttpClient.BaseAddress.");
 
     public static readonly DiagnosticDescriptor ExceptionDetail = CreateFlow(
         "MCPS2005",

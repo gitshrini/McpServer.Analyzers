@@ -2,7 +2,7 @@ using System.ComponentModel;
 using System.Diagnostics;
 using ModelContextProtocol.Server;
 
-// Every tool here is wrong on purpose. Build the project to see the warnings, and don't run it anywhere.
+// Every tool here is wrong on purpose. Build the project to see the warnings and don't run it anywhere.
 var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddHttpClient();
 builder.Services.AddMcpServer().WithHttpTransport().WithTools<ReportTools>();

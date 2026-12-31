@@ -12,4 +12,4 @@ Only the latest minor release gets fixes.
 
 ## What the package does
 
-It runs inside the compiler, reads the code being compiled and reports diagnostics. It doesn't access the network, write files or start processes, and it adds nothing to your build output.
+It runs inside the compiler, reads the code being compiled and reports diagnostics. It doesn't access the network, write files or start processes. Nothing is added to your build output.

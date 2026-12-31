@@ -223,7 +223,7 @@ internal sealed class FlowWalker
         }
     }
 
-    /// <summary>Walks a lambda where it is created. Its parameters are untrusted if it becomes a tool, or if its input is.</summary>
+    /// <summary>Walks a lambda where it is created. Its parameters are untrusted if it becomes a tool or if its input is.</summary>
     private void WalkLambda(IOperation parent, IFlowAnonymousFunctionOperation lambda, State state)
     {
         if (!_recording)
@@ -571,7 +571,7 @@ internal sealed class FlowWalker
         return startsWithOwnHost ? left | right.WithUrl(0) : left | right;
     }
 
-    /// <summary>The constant text at the left of a concatenation, or null when it starts with a variable.</summary>
+    /// <summary>The constant text at the left of a concatenation or null when it starts with a variable.</summary>
     private static string? LeadingText(IOperation left)
     {
         if (left.ConstantValue is { HasValue: true, Value: string text })

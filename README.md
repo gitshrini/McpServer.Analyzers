@@ -16,7 +16,7 @@ This is an independent project. It is not affiliated with the MCP C# SDK or its 
 
 ## An example
 
-This tool looks harmless, and its name says it only reads:
+This tool looks harmless and its name says it only reads:
 
 ```csharp
 [McpServerTool(ReadOnly = true)]
@@ -61,7 +61,7 @@ Input is followed through your own methods, services, interfaces and lambdas unt
 | Accepted | Not accepted |
 | --- | --- |
 | `allowed.Contains(value)`, comparison with a constant | `!value.Contains("rm")` or any other deny-list |
-| `Path.GetFullPath`, then `StartsWith(root)` | `StartsWith(root)` on an unresolved path, or a search for `..` |
+| `Path.GetFullPath`, then `StartsWith(root)` | `StartsWith(root)` on an unresolved path or a search for `..` |
 | `uri.Host` compared with a list | `uri.Scheme == "https"` |
 | `Regex.IsMatch(value, "^[a-z]+$")` | the same pattern without `^` and `$` |
 | Your own `IsAllowed(value)` or `EnsureValid(value)` | `string.IsNullOrEmpty(value)` |
@@ -101,7 +101,7 @@ dotnet build -p:ErrorLog=mcp.sarif%2Cversion=2.1
 
 ## Requirements
 
-.NET SDK 8.0.100 or Visual Studio 2022 17.8, or later. The target framework of your project doesn't matter.
+.NET SDK 8.0.100 or Visual Studio 2022 17.8 or later. The target framework of your project doesn't matter.
 
 ## Contributing
 
