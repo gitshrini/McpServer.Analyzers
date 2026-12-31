@@ -682,7 +682,7 @@
           "xunit.v3.runner.common": "[3.2.1]"
         }
       },
-      "McpServer.Analyzers": {
+      "McpSecurity.Analyzers": {
         "type": "Project",
         "dependencies": {
           "McpServer.Analyzers.Rules": "[1.0.0, )"
