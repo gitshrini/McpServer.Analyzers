@@ -3,8 +3,8 @@
 set -euo pipefail
 
 packages=$(realpath "${1:?usage: smoke-test.sh <folder with the .nupkg>}")
-version=$(basename "$packages"/McpServer.Analyzers.*.nupkg .nupkg)
-version=${version#McpServer.Analyzers.}
+version=$(basename "$packages"/McpSecurity.Analyzers.*.nupkg .nupkg)
+version=${version#McpSecurity.Analyzers.}
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
 cd "$work"
@@ -19,7 +19,7 @@ cat > Smoke.csproj <<EOF
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="ModelContextProtocol" Version="2.5.0" />
-    <PackageReference Include="McpServer.Analyzers" Version="$version" PrivateAssets="all" />
+    <PackageReference Include="McpSecurity.Analyzers" Version="$version" PrivateAssets="all" />
   </ItemGroup>
 </Project>
 EOF
@@ -41,4 +41,4 @@ if ! grep -q "warning MCPS2003" <<< "$output"; then
   echo "MCPS2003 was not reported by the packed analyzer" >&2
   exit 1
 fi
-echo "McpServer.Analyzers $version works"
+echo "McpSecurity.Analyzers $version works"

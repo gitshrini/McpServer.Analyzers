@@ -4,7 +4,7 @@
     <TargetFramework>netstandard2.0</TargetFramework>
     <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
     <IsRoslynComponent>true</IsRoslynComponent>
-    <!-- The code fix project ships both assemblies and owns the McpServer.Analyzers package ID. -->
+    <!-- The code fix project ships both assemblies and owns the McpSecurity.Analyzers package ID. -->
     <PackageId>McpServer.Analyzers.Rules</PackageId>
   </PropertyGroup>
 

@@ -11,7 +11,7 @@
 
   <PropertyGroup>
     <IsPackable>true</IsPackable>
-    <PackageId>McpServer.Analyzers</PackageId>
+    <PackageId>McpSecurity.Analyzers</PackageId>
     <Description>Build-time security checks for MCP servers written in C#: missing authorization, injection through tool input, token passthrough and misleading tool hints.</Description>
     <PackageTags>mcp mcp-server model-context-protocol security analyzer roslyn csharp dotnet authorization injection static-analysis</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>

@@ -1,13 +1,13 @@
-# McpServer.Analyzers
+# McpSecurity.Analyzers
 
 Build-time security checks for MCP servers written in C#. Add the package and missing authorization, injection through tool input, forwarded access tokens and misleading tool hints show up as compiler warnings.
 
 [![Build](https://github.com/gitshrini/McpServer.Analyzers/actions/workflows/ci.yml/badge.svg)](https://github.com/gitshrini/McpServer.Analyzers/actions/workflows/ci.yml)
-[![NuGet](https://img.shields.io/nuget/v/McpServer.Analyzers.svg)](https://www.nuget.org/packages/McpServer.Analyzers)
+[![NuGet](https://img.shields.io/nuget/v/McpSecurity.Analyzers.svg)](https://www.nuget.org/packages/McpSecurity.Analyzers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/gitshrini/McpServer.Analyzers/blob/main/LICENSE)
 
 ```bash
-dotnet add package McpServer.Analyzers
+dotnet add package McpSecurity.Analyzers
 ```
 
 There is nothing to configure or call. The package adds no runtime dependency, makes no network requests and works in Visual Studio, Rider, VS Code and `dotnet build`. It covers servers built on the official [ModelContextProtocol](https://www.nuget.org/packages/ModelContextProtocol) SDK.
